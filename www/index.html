@@ -6,8 +6,12 @@
 <title>숨요가</title>
 <meta name="description" content="연못가 한옥에서 여덟 명까지 함께하는 요가원, 숨요가입니다. 수업 시간과 이용권, 처음 오는 날 준비할 것을 안내합니다.">
 <meta name="theme-color" content="#f8ddd4">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap">
+<!-- 화면에 쓰는 글자만 담은 작은 글꼴. 여기에 없는 글자는 아래 인터넷 글꼴에서 불러온다. -->
+<link rel="preload" href="fonts/title.woff2?v=d237f4f6" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/body.woff2?v=dbad8602" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" media="print">
+<script>addEventListener('load', function () { setTimeout(function () { document.querySelectorAll('link[media=print]').forEach(function (l) { l.media = 'all'; }); }, 0); });</script>
 <link rel="stylesheet" href="style.css">
 <script>
 // 3D를 그릴 수 있고 데이터 절약을 켜지 않은 기기에서만 3D를 쓴다. 나머지는 사진을 보여준다.
